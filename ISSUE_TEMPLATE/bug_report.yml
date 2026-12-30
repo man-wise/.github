@@ -1,0 +1,41 @@
+name: Bug report
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! For a security problem, do not open an issue:
+        use "Report a vulnerability" in the repository's Security tab.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: e.g. 0.1.0 or a commit hash
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Machine, GPU (if any), LLM provider, and anything else that may matter.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Remove any API keys before pasting.
+      render: text
